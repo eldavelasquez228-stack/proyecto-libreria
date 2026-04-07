@@ -3,6 +3,46 @@
   "WorkspaceRootPath": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\controllers\\administradorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\administradorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\ventacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\librocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\controllers\\proveedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\proveedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\categoriacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\models\\libreriacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\libreriacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\entities\\ventaentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\entities\\ventaentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\entities\\administradorentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\entities\\administradorentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\entities\\clienteentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\entities\\clienteentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\commons\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\commons\\apiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -19,16 +59,8 @@
       "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\models\\libreriacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\libreriacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\entities\\libroentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\entities\\libroentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\entities\\clienteentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\entities\\clienteentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{F6CC55CC-4C48-05CF-9997-EAA913F81323}|WebApplication2\\WebApplication2.csproj|c:\\users\\gabby\\onedrive\\documentos\\elda\\gabriela unah\\quinto periodo\\poo\\i parcial\\practicas\\webapplication2\\webapplication2\\entities\\proveedorentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -59,6 +91,136 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "AdministradorController.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\AdministradorController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\AdministradorController.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\AdministradorController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\AdministradorController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAADwv0oAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:32:43.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VentaController.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\VentaController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\VentaController.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\VentaController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\VentaController.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAADwv0MAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:32:04.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LibroController.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\LibroController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\LibroController.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\LibroController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\LibroController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAIwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:30:15.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\ClienteController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAIwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:29:48.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProveedorController.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\ProveedorController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\ProveedorController.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\ProveedorController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\ProveedorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:28:13.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriaController.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\CategoriaController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\CategoriaController.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Controllers\\CategoriaController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\CategoriaController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAxwEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:22:27.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdministradorEntity.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\AdministradorEntity.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Entities\\AdministradorEntity.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\AdministradorEntity.cs",
+              "RelativeToolTip": "WebApplication2\\Entities\\AdministradorEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:19:06.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LibreriaContext.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Models\\LibreriaContext.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\LibreriaContext.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Models\\LibreriaContext.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\LibreriaContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:13:04.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VentaEntity.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\VentaEntity.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Entities\\VentaEntity.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\VentaEntity.cs",
+              "RelativeToolTip": "WebApplication2\\Entities\\VentaEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:19:40.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClienteEntity.cs",
+              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\ClienteEntity.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Entities\\ClienteEntity.cs",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\ClienteEntity.cs",
+              "RelativeToolTip": "WebApplication2\\Entities\\ClienteEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:04:28.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "ApiResponse.cs",
               "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Commons\\ApiResponse.cs",
               "RelativeDocumentMoniker": "WebApplication2\\Commons\\ApiResponse.cs",
@@ -71,7 +233,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 12,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\appsettings.json",
               "RelativeDocumentMoniker": "WebApplication2\\appsettings.json",
@@ -79,38 +241,23 @@
               "RelativeToolTip": "WebApplication2\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-04-07T02:20:54.286Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-07T02:20:54.286Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "LibreriaContext.cs",
-              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Models\\LibreriaContext.cs",
-              "RelativeDocumentMoniker": "WebApplication2\\Models\\LibreriaContext.cs",
-              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Models\\LibreriaContext.cs",
-              "RelativeToolTip": "WebApplication2\\Models\\LibreriaContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-07T02:13:04.063Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 11,
               "Title": "WebApplication2.csproj",
               "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
               "RelativeDocumentMoniker": "WebApplication2\\WebApplication2.csproj",
-              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\WebApplication2.csproj*",
-              "RelativeToolTip": "WebApplication2\\WebApplication2.csproj*",
+              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+              "RelativeToolTip": "WebApplication2\\WebApplication2.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-04-07T01:59:54.795Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-07T01:59:54.795Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 13,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Program.cs",
               "RelativeDocumentMoniker": "WebApplication2\\Program.cs",
@@ -118,12 +265,11 @@
               "RelativeToolTip": "WebApplication2\\Program.cs",
               "ViewState": "AgIAAAUAAAAAAAAAAAAqwBIAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-07T02:22:46.865Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-04-07T02:22:46.865Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 14,
               "Title": "LibroEntity.cs",
               "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\LibroEntity.cs",
               "RelativeDocumentMoniker": "WebApplication2\\Entities\\LibroEntity.cs",
@@ -135,19 +281,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ClienteEntity.cs",
-              "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\ClienteEntity.cs",
-              "RelativeDocumentMoniker": "WebApplication2\\Entities\\ClienteEntity.cs",
-              "ToolTip": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\ClienteEntity.cs",
-              "RelativeToolTip": "WebApplication2\\Entities\\ClienteEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-04-07T02:04:28.36Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 15,
               "Title": "ProveedorEntity.cs",
               "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\ProveedorEntity.cs",
               "RelativeDocumentMoniker": "WebApplication2\\Entities\\ProveedorEntity.cs",
@@ -159,7 +293,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 16,
               "Title": "CategoriaEntity.cs",
               "DocumentMoniker": "C:\\Users\\gabby\\OneDrive\\Documentos\\ELDA\\Gabriela UNAH\\QUINTO PERIODO\\POO\\I PARCIAL\\Practicas\\WebApplication2\\WebApplication2\\Entities\\CategoriaEntity.cs",
               "RelativeDocumentMoniker": "WebApplication2\\Entities\\CategoriaEntity.cs",
